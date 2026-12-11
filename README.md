@@ -1,5 +1,6 @@
-## Hi there 👋
+### Hi there, I'm Mario 👋
 
+Software Engineering student passionate about **Application Security**, **Offensive Cybersecurity**, and **Data Analysis**. I enjoy understanding how systems work under the hood—both to build resilient software and to uncover vulnerabilities through rigorous analysis.
 <!--
 **Finixmj/Finixmj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
